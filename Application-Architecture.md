@@ -5,7 +5,7 @@ The below diagram shows the high level design of Back-end architecture.
 
 **SurveyShrike API Microservice -** Handles survey related operations operations.[click here for](https://github.com/dreamerNcoder/SurveyShrike-API/blob/master/README.md) Details architecture of API services
 
-**SurveyShrike UI -** The ui has been build with Angular 8 with bootstrap style framework. The UI is capable of getting deployed as a service. [click here for](https://github.com/dreamerNcoder/SurveyShrike-Web/blob/master/README.md) Details architecture of API services
+**SurveyShrike UI -** The ui has been build with Angular 8 with bootstrap style framework. The UI is capable of getting deployed as a service. [click here for](https://github.com/dreamerNcoder/SurveyShrike-Web/blob/master/README.md) Details architecture of Angular services
 
 ![](https://raw.githubusercontent.com/dreamerNcoder/SurveyShrike-project-docs/master/arch.jpg)
 
